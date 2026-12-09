@@ -28,3 +28,17 @@ spec:
     targetPort: 6379
   selector:
     app: redis-pod
+
+---
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: api-svc
+spec:
+  ports:
+  - port: 9000
+    protocol: TCP
+    targetPort: 9000
+  selector:
+    app: api-pod
